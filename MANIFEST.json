@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:58:05.166491+00:00",
+  "generated_at": "2026-12-14T04:59:13.808197+00:00",
   "sources": {
     "reports/google-vrp": {
       "browse_url": "reports/google-vrp/README.md",
@@ -97,7 +97,7 @@
     },
     "writeups/medium-feed": {
       "browse_url": "writeups/medium-feed.md",
-      "bytes": 129339,
+      "bytes": 127470,
       "category": "writeups",
       "description": "Generated Medium RSS feed preserved from the original repo",
       "dest": "writeups/medium-feed.md",
